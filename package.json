@@ -1,5 +1,5 @@
 {
-  "name": "jina-mcp-tools",
+  "name": "@iflow-mcp/jina-mcp-tools",
   "version": "1.1.2",
   "description": "Jina AI Model Context Protocol (MCP) server that integrates with Jina AI APIs for web reading and search",
   "main": "index.js",
